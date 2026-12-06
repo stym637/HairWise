@@ -1,0 +1,28 @@
+/// Hotlinked image URLs directly referenced in /design/*.html.
+class HairWiseAssets {
+  HairWiseAssets._();
+
+  static const String onboardingScan =
+      'https://lh3.googleusercontent.com/aida/ALJJyrDvBwNYLeEGZFR0dUWTlaou6n0ZgqqTGwQ8XXZcgBz7j2DPTn1vTmF1QaEQDm6JqQ6jy1xTJcZ5lCSyn0ZbfsCCeWZpjEg1zr5U0WDSxqf-x3GcPwXGwgJ4N8YBqlEeMTIA7hOmFAA12lCu26weoFJgrQh59yyF9YDqGXC22P8A_4bXQIdBZgOiO25y68yu1WS7ZQJk6IRScaUbqjQ-bb9ZkVR_f0mGMM5gr6jBZe8sOQadcFPwikYMVw';
+
+  static const String avatarSatyam =
+      'https://lh3.googleusercontent.com/aida/ALJJyrDqPP9M2bMOy4cNmQ6NvdnUetNabHVn1KWxXSr7kVWzri8rcF-dCCw8OWCpye3GR6zJ33YhhbCijCoU26DoMV6os98zPljCE2o29wcA24JDAg4X5fmfF-SQB1DmLG_pzl4zp3KTl_ELNBrzZDswWLjXm3L5bdTU36HYIgDD6CfLhyzR0nHtnIjtz89il45kgRWyKjVA1GLAUMB61zBojGKGHLC-8G9BDXxxXfDT6J7RyNTCaI5xTRsc';
+
+  static const String scalpSampleAfter =
+      'https://lh3.googleusercontent.com/aida/ALJJyrBGyRYz0PBm6pHLvSJBz_IL7rUBQDnTtVZ30UfARfz9FZktAaAnkw9u2sLU7r0Ktrfy3uAys8KUoAnARziA71FJcSTQtMwcHw6684pJfagOyb6moVG8yzMY2so0AulzVdI-ABCbjtTWcsF4UwofPcwoBuA7AQ1D96j6qfgc44mHwTv6ObZ8C-Ttr9tyfZaIh5tx_qKLlM53A3G65rAW6ZC-6jLUoYgLZnkQw150kBhc8tdXQFDyzaGtazZDql8';
+
+  static const String scalpSampleBefore =
+      'https://lh3.googleusercontent.com/aida/ALJJyrBeIyrKJ94_r71fqJ0lbZ-ZHAUFId7leppVnTOvFXp2C0M4H85qujJiY7_JQXQQecHsOwglIJwGodwPtocRxu1gTPD-UBIM7qSmv2fm-Ko4Ji9piSwIcDz7md7OTdH3QIKaNVDuwwNUllDJWMQ74odbKxYJ7tyS7vduYUvY51E-FN1WG5YwLbnFF0KDhOqb4ZzU3Ryrt9PyN8M7bugeMtfIZuri92kfrKkoJQN0iODlaS-24T1wbLLeVihKs5Ur';
+
+  static const String productSerum =
+      'https://lh3.googleusercontent.com/aida/ALJJyrDHclnF-sWOcQaMTsPdF08J5dzWw6HfyuzUfp65ZxDB3lU4UrcgyXkoDgEMiCizcUOukKT8PPIcXcsqTv1Kye175vzIPA5h-xOMbp8SSsNp1wm2kJEdxhdJaGJsjhSYSoMOseDCi_-a6RRCB5bcmkMWMMAzemoUnmUBo9NfmRZUz7OJB5wdMgQiMs4PMTPsYiyFsDLfX3VNXzfvNaim4ny8VhRwNAFVIYFn85c8Meyrl-S5IyM9wyVn';
+
+  static const String productShampoo =
+      'https://lh3.googleusercontent.com/aida/ALJJyrBFbefMsLJTmWWhd8GBoTLbCmFDCGGx9sp0y-xm8SN9GUIKTDx9wzPRV8SLTGDy4g1flKzPAeG9ESP-y4IxpV58O44xi4akLuTaB4Qi1PumtZ8f36sNDEcEhy7CHTOAI16l4tcE4EAdbSZ4F8_08q_DiPEElhJPSRGNQP5B_m9cp9P7NRWriFwYHLSuVdLYnivz0PSFmC2QVFHbShSh8HWHif3-PNSchMXL_wr1MlyIjrTjU49luWDYhUs';
+
+  static const String doctorAnanya =
+      'https://lh3.googleusercontent.com/aida/ALJJyrCnz4G5XdQ7neiklj732FuNsEhaBtshxeZHORhBbBjd41c2Irn8L5j1Yikm9_17LV7zIeOiVekRq0fPaTlSCbPTonSD3cTVcCGqF4FEvm6_Myz-sctDEZoKIy6xWjVtRvxf_7EssBG3gfut4E-V0brqaMTV-uDlICNg31reC3B319DSPdYJbnQC5T7-JFnL-doQEmiNaEWY6VMvdIYgFxsP6dc2RQfFKeHu5yOm2CoPNQUFyP9V2vs';
+
+  static const String doctorRohan =
+      'https://lh3.googleusercontent.com/aida/ALJJyrAOtpFh3-Pa2N1TGs6RrhO1Wli6KTl5T6L5GxT_IerTIFMkpoFUPABvv83UJvPykOL4x_3wwJvNtkrdfQSJw9R0OMOw395UPf4-f1csif2vEiYEUiN1IqwomUmitiapuaS7uc4H9Qu16OSDFJTEjEtSRV1q5aC13_HnrW4AxgbrZN2BqolYMlMQQ7KiVf5ZnPtAbckPN-0xehPbr1vuFGJTqhUCqKPLPinR2stfGb_daSyoX6F62g';
+}
