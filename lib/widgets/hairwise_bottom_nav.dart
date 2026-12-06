@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../theme/hairwise_theme.dart';
@@ -15,9 +14,21 @@ class HairWiseBottomNav extends StatelessWidget {
 
   static const _items = [
     (label: 'Home', icon: Icons.home_outlined, activeIcon: Icons.home),
-    (label: 'Progress', icon: Icons.insights_outlined, activeIcon: Icons.insights),
-    (label: 'Products', icon: Icons.shopping_bag_outlined, activeIcon: Icons.shopping_bag),
-    (label: 'Consult', icon: Icons.medical_services_outlined, activeIcon: Icons.medical_services),
+    (
+      label: 'Progress',
+      icon: Icons.insights_outlined,
+      activeIcon: Icons.insights
+    ),
+    (
+      label: 'Products',
+      icon: Icons.shopping_bag_outlined,
+      activeIcon: Icons.shopping_bag
+    ),
+    (
+      label: 'Consult',
+      icon: Icons.medical_services_outlined,
+      activeIcon: Icons.medical_services
+    ),
     (label: 'Profile', icon: Icons.person_outline, activeIcon: Icons.person),
   ];
 
@@ -58,7 +69,9 @@ class HairWiseBottomNav extends StatelessWidget {
                       height: 4,
                       margin: const EdgeInsets.only(bottom: 4),
                       decoration: BoxDecoration(
-                        color: active ? HairWiseColors.primary : Colors.transparent,
+                        color: active
+                            ? HairWiseColors.primary
+                            : Colors.transparent,
                         borderRadius: BorderRadius.circular(HairWiseRadii.full),
                       ),
                     ),
